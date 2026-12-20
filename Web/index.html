@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="第三把刀">
+<meta name="theme-color" content="#0b0d12">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="css/style.css">
+<title>第三把刀 · iOS</title>
+</head>
+<body>
+<div id="app">
+  <canvas id="game"></canvas>
+
+  <!-- 主菜单 -->
+  <section id="menu" class="screen">
+    <h1>第三把刀</h1>
+    <p class="sub">Third Blade · iOS 重制版</p>
+    <div class="btns">
+      <button id="btn-play" class="primary">开始战斗</button>
+      <button id="btn-gallery">素材图鉴</button>
+      <button id="btn-about">关于本版本</button>
+    </div>
+    <p class="hint">触屏：左下摇杆移动，右下按钮攻击 / 跳</p>
+  </section>
+
+  <!-- 图鉴 -->
+  <section id="gallery" class="screen hidden">
+    <header><button id="gal-back">返回</button><span id="gal-title">素材</span></header>
+    <div id="gal-list"></div>
+    <canvas id="gal-view"></canvas>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" class="screen hidden">
+    <header><button id="about-back">返回</button><span>关于</span></header>
+    <div class="about-body">
+      <h2>这是什么</h2>
+      <p>由 Android 包 <code>com.com2us.thirdblade.normal.freefull.google.global.android.common</code> 的素材提取而来的 iOS 端重制工程。</p>
+      <p>原版是 2011 年 com2us 自研 C++ 引擎（OpenGL ES 1.x，只含 armeabi 32 位 ARM 二进制），iOS 无法直接加载这个 ELF，所以这里是以原素材重建的渲染与战斗层。</p>
+      <p id="asset-stat">素材统计加载中…</p>
+    </div>
+  </section>
+
+  <!-- 战斗 HUD -->
+  <div id="hud" class="hidden">
+    <div class="hpwrap"><div id="hp" class="hp"></div><span id="hp-txt">100</span></div>
+    <div id="combo" class="hidden">0 HIT</div>
+    <div id="score">SCORE 0</div>
+  </div>
+
+  <!-- 触摸控制 -->
+  <div id="touch" class="hidden">
+    <div id="stick" class="stick"><div id="stick-knob"></div></div>
+    <div class="actions">
+      <button id="btn-atk" class="act atk">斩</button>
+      <button id="btn-jump" class="act jump">跳</button>
+    </div>
+  </div>
+
+  <div id="loading" class="screen"><div class="spinner"></div><p id="load-txt">载入素材…</p></div>
+</div>
+<script src="js/sfx.js"></script>
+  <script src="js/assets.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/game.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

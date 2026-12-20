@@ -1,0 +1,79 @@
+name: build-ipa
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+jobs:
+  build:
+    name: Build ThirdBlade.ipa (unsigned + ad-hoc)
+    runs-on: macos-14
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show toolchain
+        run: |
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-version
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        working-directory: ios
+        run: |
+          xcodegen generate
+          ls -la
+
+      - name: Build for device (no signing)
+        working-directory: ios
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project ThirdBlade.xcodeproj \
+            -scheme ThirdBlade \
+            -sdk iphoneos \
+            -configuration Release \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            ONLY_ACTIVE_ARCH=NO \
+            ARCHS=arm64 \
+            build 2>&1 | tee build.log | tail -n 40
+
+      - name: Package Payload and ad-hoc sign
+        working-directory: ios
+        run: |
+          APP="build/Build/Products/Release-iphoneos/ThirdBlade.app"
+          test -d "$APP" || { echo "app missing"; exit 1; }
+          mkdir -p build/ipa/Payload
+          cp -R "$APP" build/ipa/Payload/
+          # TrollStore 走 CoreTrust，不需要真证书；ad-hoc 签名足以让包结构合法
+          codesign --force --deep --sign - build/ipa/Payload/ThirdBlade.app
+          codesign -dv build/ipa/Payload/ThirdBlade.app 2>&1 | head -n 8 || true
+          cd build/ipa
+          zip -qry ThirdBlade.ipa Payload
+          ls -lh ThirdBlade.ipa
+          unzip -l ThirdBlade.ipa | head -n 12
+
+      - name: Upload ipa
+        uses: actions/upload-artifact@v4
+        with:
+          name: ThirdBlade-ipa
+          path: ios/build/ipa/ThirdBlade.ipa
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Upload build log on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: ios/build.log
+          if-no-files-found: ignore
+          retention-days: 7

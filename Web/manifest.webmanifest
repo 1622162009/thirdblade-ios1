@@ -1,0 +1,15 @@
+{
+  "name": "第三把刀 · iOS 重制版",
+  "short_name": "第三把刀",
+  "description": "由 com2us Third Blade 的 Android 包素材重建的横版本动作游戏",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#05070a",
+  "theme_color": "#0b0d12",
+  "icons": [
+    { "src": "assets/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

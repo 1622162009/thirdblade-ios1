@@ -1,0 +1,587 @@
+{
+    "generated":  "2026-12-20 13:33",
+    "note":  "自动推断的动作分段：16x16 灰度 + 3 帧平滑局部中位数差分切分，短段按能量并入邻居；label 由循环性/重心位移/时长启发式推断，atk1-3 按出现顺序。",
+    "method":  {
+                   "minSeg":  4,
+                   "sigma":  2.6,
+                   "size":  16
+               },
+    "atlases":  [
+                    {
+                        "atlas":  "kale_2hsword",
+                        "frameCount":  977,
+                        "segments":  [
+                                         {
+                                             "from":  0,
+                                             "count":  29,
+                                             "inner":  13.034,
+                                             "loop":  29.957,
+                                             "dx":  0.041,
+                                             "dy":  -0.021,
+                                             "mass":  0.163,
+                                             "label":  "atk1"
+                                         },
+                                         {
+                                             "from":  29,
+                                             "count":  22,
+                                             "inner":  24.718,
+                                             "loop":  66.419,
+                                             "dx":  -0.002,
+                                             "dy":  0.161,
+                                             "mass":  0.225,
+                                             "label":  "atk2"
+                                         },
+                                         {
+                                             "from":  51,
+                                             "count":  4,
+                                             "inner":  47.268,
+                                             "loop":  47.219,
+                                             "dx":  -0.202,
+                                             "dy":  0.039,
+                                             "mass":  0.213,
+                                             "label":  "hit"
+                                         },
+                                         {
+                                             "from":  55,
+                                             "count":  28,
+                                             "inner":  15.959,
+                                             "loop":  44.521,
+                                             "dx":  0.027,
+                                             "dy":  -0.187,
+                                             "mass":  0.162,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  83,
+                                             "count":  18,
+                                             "inner":  23.904,
+                                             "loop":  52.86,
+                                             "dx":  -0.071,
+                                             "dy":  0.125,
+                                             "mass":  0.196,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  101,
+                                             "count":  66,
+                                             "inner":  16.63,
+                                             "loop":  60.238,
+                                             "dx":  -0.207,
+                                             "dy":  0.21,
+                                             "mass":  0.188,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  167,
+                                             "count":  16,
+                                             "inner":  31.581,
+                                             "loop":  47.389,
+                                             "dx":  -0.043,
+                                             "dy":  -0.047,
+                                             "mass":  0.156,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  183,
+                                             "count":  6,
+                                             "inner":  37.09,
+                                             "loop":  55.653,
+                                             "dx":  0.123,
+                                             "dy":  0.146,
+                                             "mass":  0.195,
+                                             "label":  "hit"
+                                         },
+                                         {
+                                             "from":  189,
+                                             "count":  6,
+                                             "inner":  44.078,
+                                             "loop":  24.601,
+                                             "dx":  -0.11,
+                                             "dy":  -0.04,
+                                             "mass":  0.156,
+                                             "label":  "hit"
+                                         },
+                                         {
+                                             "from":  195,
+                                             "count":  5,
+                                             "inner":  34.671,
+                                             "loop":  34.789,
+                                             "dx":  -0.156,
+                                             "dy":  0.124,
+                                             "mass":  0.126,
+                                             "label":  "hit"
+                                         },
+                                         {
+                                             "from":  200,
+                                             "count":  11,
+                                             "inner":  24.037,
+                                             "loop":  46.531,
+                                             "dx":  0.157,
+                                             "dy":  0.043,
+                                             "mass":  0.138,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  211,
+                                             "count":  8,
+                                             "inner":  42.686,
+                                             "loop":  46.187,
+                                             "dx":  -0.029,
+                                             "dy":  -0.002,
+                                             "mass":  0.148,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  219,
+                                             "count":  17,
+                                             "inner":  32.938,
+                                             "loop":  66.051,
+                                             "dx":  -0.205,
+                                             "dy":  0.031,
+                                             "mass":  0.124,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  236,
+                                             "count":  11,
+                                             "inner":  18.866,
+                                             "loop":  35.775,
+                                             "dx":  -0.005,
+                                             "dy":  -0.07,
+                                             "mass":  0.164,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  247,
+                                             "count":  157,
+                                             "inner":  6.193,
+                                             "loop":  59.386,
+                                             "dx":  0.118,
+                                             "dy":  0.216,
+                                             "mass":  0.404,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  404,
+                                             "count":  26,
+                                             "inner":  23.99,
+                                             "loop":  45.395,
+                                             "dx":  -0.107,
+                                             "dy":  -0.003,
+                                             "mass":  0.178,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  430,
+                                             "count":  5,
+                                             "inner":  40.818,
+                                             "loop":  54.038,
+                                             "dx":  -0.025,
+                                             "dy":  0.267,
+                                             "mass":  0.19,
+                                             "label":  "hit"
+                                         },
+                                         {
+                                             "from":  435,
+                                             "count":  13,
+                                             "inner":  25.518,
+                                             "loop":  42.844,
+                                             "dx":  0.114,
+                                             "dy":  0.203,
+                                             "mass":  0.192,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  448,
+                                             "count":  10,
+                                             "inner":  41.333,
+                                             "loop":  72.694,
+                                             "dx":  0.17,
+                                             "dy":  0.173,
+                                             "mass":  0.095,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  458,
+                                             "count":  44,
+                                             "inner":  17.564,
+                                             "loop":  31.032,
+                                             "dx":  0.108,
+                                             "dy":  -0.037,
+                                             "mass":  0.172,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  502,
+                                             "count":  28,
+                                             "inner":  23.275,
+                                             "loop":  47.306,
+                                             "dx":  -0.106,
+                                             "dy":  -0.251,
+                                             "mass":  0.154,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  530,
+                                             "count":  4,
+                                             "inner":  34.308,
+                                             "loop":  23.957,
+                                             "dx":  -0.137,
+                                             "dy":  0.135,
+                                             "mass":  0.149,
+                                             "label":  "hit"
+                                         },
+                                         {
+                                             "from":  534,
+                                             "count":  16,
+                                             "inner":  26.419,
+                                             "loop":  49.81,
+                                             "dx":  0.132,
+                                             "dy":  0.182,
+                                             "mass":  0.166,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  550,
+                                             "count":  7,
+                                             "inner":  41.34,
+                                             "loop":  68.639,
+                                             "dx":  0.33,
+                                             "dy":  0.084,
+                                             "mass":  0.08,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  557,
+                                             "count":  240,
+                                             "inner":  19.094,
+                                             "loop":  55.801,
+                                             "dx":  0.007,
+                                             "dy":  0.187,
+                                             "mass":  0.14,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  797,
+                                             "count":  4,
+                                             "inner":  55.487,
+                                             "loop":  49.934,
+                                             "dx":  0.186,
+                                             "dy":  0.091,
+                                             "mass":  0.184,
+                                             "label":  "hit"
+                                         },
+                                         {
+                                             "from":  801,
+                                             "count":  30,
+                                             "inner":  27.826,
+                                             "loop":  28.389,
+                                             "dx":  -0.065,
+                                             "dy":  0.053,
+                                             "mass":  0.171,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  831,
+                                             "count":  7,
+                                             "inner":  20.521,
+                                             "loop":  42.063,
+                                             "dx":  -0.015,
+                                             "dy":  0.173,
+                                             "mass":  0.186,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  838,
+                                             "count":  6,
+                                             "inner":  39.755,
+                                             "loop":  56.8,
+                                             "dx":  0.074,
+                                             "dy":  0.108,
+                                             "mass":  0.183,
+                                             "label":  "hit"
+                                         },
+                                         {
+                                             "from":  844,
+                                             "count":  5,
+                                             "inner":  40.835,
+                                             "loop":  30.007,
+                                             "dx":  -0.083,
+                                             "dy":  0.056,
+                                             "mass":  0.098,
+                                             "label":  "hit"
+                                         },
+                                         {
+                                             "from":  849,
+                                             "count":  5,
+                                             "inner":  45.101,
+                                             "loop":  54.19,
+                                             "dx":  -0.035,
+                                             "dy":  0.084,
+                                             "mass":  0.064,
+                                             "label":  "hit"
+                                         },
+                                         {
+                                             "from":  854,
+                                             "count":  12,
+                                             "inner":  33.318,
+                                             "loop":  29.423,
+                                             "dx":  -0.037,
+                                             "dy":  0.115,
+                                             "mass":  0.137,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  866,
+                                             "count":  31,
+                                             "inner":  12.304,
+                                             "loop":  47.233,
+                                             "dx":  -0.08,
+                                             "dy":  -0.035,
+                                             "mass":  0.129,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  897,
+                                             "count":  33,
+                                             "inner":  27.083,
+                                             "loop":  44.298,
+                                             "dx":  0.059,
+                                             "dy":  0.126,
+                                             "mass":  0.11,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  930,
+                                             "count":  47,
+                                             "inner":  22.905,
+                                             "loop":  28.946,
+                                             "dx":  0.148,
+                                             "dy":  0.26,
+                                             "mass":  0.089,
+                                             "label":  "die"
+                                         }
+                                     ]
+                    },
+                    {
+                        "atlas":  "zombie_male",
+                        "frameCount":  45,
+                        "segments":  [
+                                         {
+                                             "from":  0,
+                                             "count":  22,
+                                             "inner":  16.949,
+                                             "loop":  34.707,
+                                             "dx":  0.05,
+                                             "dy":  -0.026,
+                                             "mass":  0.207,
+                                             "label":  "atk1"
+                                         },
+                                         {
+                                             "from":  22,
+                                             "count":  8,
+                                             "inner":  31.712,
+                                             "loop":  56.305,
+                                             "dx":  -0.082,
+                                             "dy":  0.013,
+                                             "mass":  0.224,
+                                             "label":  "atk2"
+                                         },
+                                         {
+                                             "from":  30,
+                                             "count":  15,
+                                             "inner":  28.258,
+                                             "loop":  59.095,
+                                             "dx":  0.019,
+                                             "dy":  -0.147,
+                                             "mass":  0.27,
+                                             "label":  "die"
+                                         }
+                                     ]
+                    },
+                    {
+                        "atlas":  "zombie_female",
+                        "frameCount":  60,
+                        "segments":  [
+                                         {
+                                             "from":  0,
+                                             "count":  10,
+                                             "inner":  13.43,
+                                             "loop":  59.006,
+                                             "dx":  0.167,
+                                             "dy":  0.026,
+                                             "mass":  0.227,
+                                             "label":  "atk1"
+                                         },
+                                         {
+                                             "from":  10,
+                                             "count":  24,
+                                             "inner":  30.519,
+                                             "loop":  72.526,
+                                             "dx":  0.211,
+                                             "dy":  0.246,
+                                             "mass":  0.256,
+                                             "label":  "atk2"
+                                         },
+                                         {
+                                             "from":  34,
+                                             "count":  16,
+                                             "inner":  28.315,
+                                             "loop":  66.828,
+                                             "dx":  0.12,
+                                             "dy":  -0.139,
+                                             "mass":  0.302,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  50,
+                                             "count":  10,
+                                             "inner":  30.188,
+                                             "loop":  31.795,
+                                             "dx":  0.058,
+                                             "dy":  0.064,
+                                             "mass":  0.278,
+                                             "label":  "die"
+                                         }
+                                     ]
+                    },
+                    {
+                        "atlas":  "zombie_hunter",
+                        "frameCount":  42,
+                        "segments":  [
+                                         {
+                                             "from":  0,
+                                             "count":  32,
+                                             "inner":  19.251,
+                                             "loop":  58.741,
+                                             "dx":  0.071,
+                                             "dy":  0.195,
+                                             "mass":  0.198,
+                                             "label":  "atk1"
+                                         },
+                                         {
+                                             "from":  32,
+                                             "count":  10,
+                                             "inner":  18.16,
+                                             "loop":  42.087,
+                                             "dx":  0.105,
+                                             "dy":  0.06,
+                                             "mass":  0.43,
+                                             "label":  "die"
+                                         }
+                                     ]
+                    },
+                    {
+                        "atlas":  "mon_mutant",
+                        "frameCount":  86,
+                        "segments":  [
+                                         {
+                                             "from":  0,
+                                             "count":  28,
+                                             "inner":  19.603,
+                                             "loop":  55.524,
+                                             "dx":  0.142,
+                                             "dy":  -0.043,
+                                             "mass":  0.167,
+                                             "label":  "atk1"
+                                         },
+                                         {
+                                             "from":  28,
+                                             "count":  18,
+                                             "inner":  22.553,
+                                             "loop":  52.057,
+                                             "dx":  0.001,
+                                             "dy":  -0.006,
+                                             "mass":  0.174,
+                                             "label":  "atk2"
+                                         },
+                                         {
+                                             "from":  46,
+                                             "count":  10,
+                                             "inner":  26.07,
+                                             "loop":  52.01,
+                                             "dx":  0.114,
+                                             "dy":  -0.058,
+                                             "mass":  0.165,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  56,
+                                             "count":  21,
+                                             "inner":  25.878,
+                                             "loop":  65.668,
+                                             "dx":  -0.069,
+                                             "dy":  -0.102,
+                                             "mass":  0.153,
+                                             "label":  "atk3"
+                                         },
+                                         {
+                                             "from":  77,
+                                             "count":  9,
+                                             "inner":  17.596,
+                                             "loop":  68.89,
+                                             "dx":  0.146,
+                                             "dy":  -0.179,
+                                             "mass":  0.436,
+                                             "label":  "die"
+                                         }
+                                     ]
+                    },
+                    {
+                        "atlas":  "arcade_a_01",
+                        "frameCount":  65,
+                        "segments":  [
+                                         {
+                                             "from":  0,
+                                             "count":  13,
+                                             "inner":  24.024,
+                                             "loop":  60.433,
+                                             "dx":  -0.03,
+                                             "dy":  0.166,
+                                             "mass":  0.29,
+                                             "label":  "atk1"
+                                         },
+                                         {
+                                             "from":  13,
+                                             "count":  12,
+                                             "inner":  26.961,
+                                             "loop":  42.929,
+                                             "dx":  0.195,
+                                             "dy":  0.193,
+                                             "mass":  0.226,
+                                             "label":  "atk2"
+                                         },
+                                         {
+                                             "from":  25,
+                                             "count":  6,
+                                             "inner":  22.623,
+                                             "loop":  16.362,
+                                             "dx":  -0.06,
+                                             "dy":  -0.048,
+                                             "mass":  0.27,
+                                             "label":  "hit"
+                                         },
+                                         {
+                                             "from":  31,
+                                             "count":  4,
+                                             "inner":  35.006,
+                                             "loop":  36.381,
+                                             "dx":  -0.009,
+                                             "dy":  -0.072,
+                                             "mass":  0.353,
+                                             "label":  "hit"
+                                         },
+                                         {
+                                             "from":  35,
+                                             "count":  30,
+                                             "inner":  6.161,
+                                             "loop":  9.572,
+                                             "dx":  -0.005,
+                                             "dy":  0.003,
+                                             "mass":  0.484,
+                                             "label":  "die"
+                                         }
+                                     ]
+                    }
+                ]
+}

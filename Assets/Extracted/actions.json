@@ -1,0 +1,510 @@
+﻿{
+    "generated":  "2026-12-20T13:29:28",
+    "method":  "adjacent-frame L1 diff on 16x16 gray, adaptive cut at mean+1.2*std",
+    "atlases":  {
+                    "zombie_female":  {
+                                          "frames":  60,
+                                          "meanDiff":  28.44,
+                                          "stdDiff":  19.515,
+                                          "cutThreshold":  51.858,
+                                          "segments":  [
+                                                           {
+                                                               "start":  0,
+                                                               "end":  8,
+                                                               "count":  9,
+                                                               "innerDiff":  7.486
+                                                           },
+                                                           {
+                                                               "start":  9,
+                                                               "end":  17,
+                                                               "count":  9,
+                                                               "innerDiff":  21.44
+                                                           },
+                                                           {
+                                                               "start":  18,
+                                                               "end":  59,
+                                                               "count":  42,
+                                                               "innerDiff":  32.397
+                                                           }
+                                                       ]
+                                      },
+                    "mon_mutant":  {
+                                       "frames":  86,
+                                       "meanDiff":  23.293,
+                                       "stdDiff":  14.371,
+                                       "cutThreshold":  40.538,
+                                       "segments":  [
+                                                        {
+                                                            "start":  0,
+                                                            "end":  22,
+                                                            "count":  23,
+                                                            "innerDiff":  18.102
+                                                        },
+                                                        {
+                                                            "start":  23,
+                                                            "end":  26,
+                                                            "count":  4,
+                                                            "innerDiff":  9.697
+                                                        },
+                                                        {
+                                                            "start":  27,
+                                                            "end":  44,
+                                                            "count":  18,
+                                                            "innerDiff":  21.025
+                                                        },
+                                                        {
+                                                            "start":  45,
+                                                            "end":  75,
+                                                            "count":  31,
+                                                            "innerDiff":  26.138
+                                                        },
+                                                        {
+                                                            "start":  76,
+                                                            "end":  84,
+                                                            "count":  9,
+                                                            "innerDiff":  17.896
+                                                        },
+                                                        {
+                                                            "start":  85,
+                                                            "end":  85,
+                                                            "count":  1,
+                                                            "innerDiff":  0
+                                                        }
+                                                    ]
+                                   },
+                    "kale_2hsword":  {
+                                         "frames":  977,
+                                         "meanDiff":  20.732,
+                                         "stdDiff":  17.71,
+                                         "cutThreshold":  41.984,
+                                         "segments":  [
+                                                          {
+                                                              "start":  0,
+                                                              "end":  17,
+                                                              "count":  18,
+                                                              "innerDiff":  3.106
+                                                          },
+                                                          {
+                                                              "start":  18,
+                                                              "end":  22,
+                                                              "count":  5,
+                                                              "innerDiff":  20.014
+                                                          },
+                                                          {
+                                                              "start":  23,
+                                                              "end":  29,
+                                                              "count":  7,
+                                                              "innerDiff":  26.524
+                                                          },
+                                                          {
+                                                              "start":  30,
+                                                              "end":  34,
+                                                              "count":  5,
+                                                              "innerDiff":  7.626
+                                                          },
+                                                          {
+                                                              "start":  35,
+                                                              "end":  59,
+                                                              "count":  25,
+                                                              "innerDiff":  31.617
+                                                          },
+                                                          {
+                                                              "start":  60,
+                                                              "end":  74,
+                                                              "count":  15,
+                                                              "innerDiff":  9.4
+                                                          },
+                                                          {
+                                                              "start":  75,
+                                                              "end":  81,
+                                                              "count":  7,
+                                                              "innerDiff":  3.587
+                                                          },
+                                                          {
+                                                              "start":  82,
+                                                              "end":  87,
+                                                              "count":  6,
+                                                              "innerDiff":  21.14
+                                                          },
+                                                          {
+                                                              "start":  88,
+                                                              "end":  92,
+                                                              "count":  5,
+                                                              "innerDiff":  10.312
+                                                          },
+                                                          {
+                                                              "start":  93,
+                                                              "end":  114,
+                                                              "count":  22,
+                                                              "innerDiff":  28.791
+                                                          },
+                                                          {
+                                                              "start":  115,
+                                                              "end":  119,
+                                                              "count":  5,
+                                                              "innerDiff":  21.576
+                                                          },
+                                                          {
+                                                              "start":  120,
+                                                              "end":  126,
+                                                              "count":  7,
+                                                              "innerDiff":  6.221
+                                                          },
+                                                          {
+                                                              "start":  127,
+                                                              "end":  132,
+                                                              "count":  6,
+                                                              "innerDiff":  24.853
+                                                          },
+                                                          {
+                                                              "start":  133,
+                                                              "end":  136,
+                                                              "count":  4,
+                                                              "innerDiff":  11.214
+                                                          },
+                                                          {
+                                                              "start":  137,
+                                                              "end":  145,
+                                                              "count":  9,
+                                                              "innerDiff":  7.569
+                                                          },
+                                                          {
+                                                              "start":  146,
+                                                              "end":  166,
+                                                              "count":  21,
+                                                              "innerDiff":  9.069
+                                                          },
+                                                          {
+                                                              "start":  167,
+                                                              "end":  200,
+                                                              "count":  34,
+                                                              "innerDiff":  37.067
+                                                          },
+                                                          {
+                                                              "start":  201,
+                                                              "end":  205,
+                                                              "count":  5,
+                                                              "innerDiff":  3.361
+                                                          },
+                                                          {
+                                                              "start":  206,
+                                                              "end":  240,
+                                                              "count":  35,
+                                                              "innerDiff":  34.631
+                                                          },
+                                                          {
+                                                              "start":  241,
+                                                              "end":  245,
+                                                              "count":  5,
+                                                              "innerDiff":  2.637
+                                                          },
+                                                          {
+                                                              "start":  246,
+                                                              "end":  297,
+                                                              "count":  52,
+                                                              "innerDiff":  8.437
+                                                          },
+                                                          {
+                                                              "start":  298,
+                                                              "end":  301,
+                                                              "count":  4,
+                                                              "innerDiff":  0.555
+                                                          },
+                                                          {
+                                                              "start":  302,
+                                                              "end":  313,
+                                                              "count":  12,
+                                                              "innerDiff":  0.859
+                                                          },
+                                                          {
+                                                              "start":  314,
+                                                              "end":  317,
+                                                              "count":  4,
+                                                              "innerDiff":  0.37
+                                                          },
+                                                          {
+                                                              "start":  318,
+                                                              "end":  324,
+                                                              "count":  7,
+                                                              "innerDiff":  0.807
+                                                          },
+                                                          {
+                                                              "start":  325,
+                                                              "end":  330,
+                                                              "count":  6,
+                                                              "innerDiff":  1.143
+                                                          },
+                                                          {
+                                                              "start":  331,
+                                                              "end":  337,
+                                                              "count":  7,
+                                                              "innerDiff":  3.62
+                                                          },
+                                                          {
+                                                              "start":  338,
+                                                              "end":  343,
+                                                              "count":  6,
+                                                              "innerDiff":  0.639
+                                                          },
+                                                          {
+                                                              "start":  344,
+                                                              "end":  359,
+                                                              "count":  16,
+                                                              "innerDiff":  4.078
+                                                          },
+                                                          {
+                                                              "start":  360,
+                                                              "end":  366,
+                                                              "count":  7,
+                                                              "innerDiff":  1.373
+                                                          },
+                                                          {
+                                                              "start":  367,
+                                                              "end":  372,
+                                                              "count":  6,
+                                                              "innerDiff":  2.164
+                                                          },
+                                                          {
+                                                              "start":  373,
+                                                              "end":  381,
+                                                              "count":  9,
+                                                              "innerDiff":  3.894
+                                                          },
+                                                          {
+                                                              "start":  382,
+                                                              "end":  440,
+                                                              "count":  59,
+                                                              "innerDiff":  21.412
+                                                          },
+                                                          {
+                                                              "start":  441,
+                                                              "end":  475,
+                                                              "count":  35,
+                                                              "innerDiff":  33.814
+                                                          },
+                                                          {
+                                                              "start":  476,
+                                                              "end":  480,
+                                                              "count":  5,
+                                                              "innerDiff":  2.018
+                                                          },
+                                                          {
+                                                              "start":  481,
+                                                              "end":  539,
+                                                              "count":  59,
+                                                              "innerDiff":  19.314
+                                                          },
+                                                          {
+                                                              "start":  540,
+                                                              "end":  574,
+                                                              "count":  35,
+                                                              "innerDiff":  32.772
+                                                          },
+                                                          {
+                                                              "start":  575,
+                                                              "end":  579,
+                                                              "count":  5,
+                                                              "innerDiff":  2.355
+                                                          },
+                                                          {
+                                                              "start":  580,
+                                                              "end":  583,
+                                                              "count":  4,
+                                                              "innerDiff":  2.478
+                                                          },
+                                                          {
+                                                              "start":  584,
+                                                              "end":  589,
+                                                              "count":  6,
+                                                              "innerDiff":  2.002
+                                                          },
+                                                          {
+                                                              "start":  590,
+                                                              "end":  618,
+                                                              "count":  29,
+                                                              "innerDiff":  19.743
+                                                          },
+                                                          {
+                                                              "start":  619,
+                                                              "end":  638,
+                                                              "count":  20,
+                                                              "innerDiff":  18.94
+                                                          },
+                                                          {
+                                                              "start":  639,
+                                                              "end":  673,
+                                                              "count":  35,
+                                                              "innerDiff":  21.588
+                                                          },
+                                                          {
+                                                              "start":  674,
+                                                              "end":  678,
+                                                              "count":  5,
+                                                              "innerDiff":  7.869
+                                                          },
+                                                          {
+                                                              "start":  679,
+                                                              "end":  737,
+                                                              "count":  59,
+                                                              "innerDiff":  16.27
+                                                          },
+                                                          {
+                                                              "start":  738,
+                                                              "end":  772,
+                                                              "count":  35,
+                                                              "innerDiff":  25.478
+                                                          },
+                                                          {
+                                                              "start":  773,
+                                                              "end":  777,
+                                                              "count":  5,
+                                                              "innerDiff":  2.49
+                                                          },
+                                                          {
+                                                              "start":  778,
+                                                              "end":  784,
+                                                              "count":  7,
+                                                              "innerDiff":  7.876
+                                                          },
+                                                          {
+                                                              "start":  785,
+                                                              "end":  836,
+                                                              "count":  52,
+                                                              "innerDiff":  27.079
+                                                          },
+                                                          {
+                                                              "start":  837,
+                                                              "end":  871,
+                                                              "count":  35,
+                                                              "innerDiff":  37.553
+                                                          },
+                                                          {
+                                                              "start":  872,
+                                                              "end":  876,
+                                                              "count":  5,
+                                                              "innerDiff":  3.591
+                                                          },
+                                                          {
+                                                              "start":  877,
+                                                              "end":  904,
+                                                              "count":  28,
+                                                              "innerDiff":  14.471
+                                                          },
+                                                          {
+                                                              "start":  905,
+                                                              "end":  910,
+                                                              "count":  6,
+                                                              "innerDiff":  13.174
+                                                          },
+                                                          {
+                                                              "start":  911,
+                                                              "end":  914,
+                                                              "count":  4,
+                                                              "innerDiff":  13.179
+                                                          },
+                                                          {
+                                                              "start":  915,
+                                                              "end":  935,
+                                                              "count":  21,
+                                                              "innerDiff":  25.229
+                                                          },
+                                                          {
+                                                              "start":  936,
+                                                              "end":  970,
+                                                              "count":  35,
+                                                              "innerDiff":  26.687
+                                                          },
+                                                          {
+                                                              "start":  971,
+                                                              "end":  975,
+                                                              "count":  5,
+                                                              "innerDiff":  1.996
+                                                          },
+                                                          {
+                                                              "start":  976,
+                                                              "end":  976,
+                                                              "count":  1,
+                                                              "innerDiff":  0
+                                                          }
+                                                      ]
+                                     },
+                    "zombie_male":  {
+                                        "frames":  45,
+                                        "meanDiff":  24.126,
+                                        "stdDiff":  15.522,
+                                        "cutThreshold":  42.752,
+                                        "segments":  [
+                                                         {
+                                                             "start":  0,
+                                                             "end":  6,
+                                                             "count":  7,
+                                                             "innerDiff":  7.616
+                                                         },
+                                                         {
+                                                             "start":  7,
+                                                             "end":  12,
+                                                             "count":  6,
+                                                             "innerDiff":  8.584
+                                                         },
+                                                         {
+                                                             "start":  13,
+                                                             "end":  44,
+                                                             "count":  32,
+                                                             "innerDiff":  29.675
+                                                         }
+                                                     ]
+                                    },
+                    "zombie_hunter":  {
+                                          "frames":  42,
+                                          "meanDiff":  19.56,
+                                          "stdDiff":  12.466,
+                                          "cutThreshold":  34.519,
+                                          "segments":  [
+                                                           {
+                                                               "start":  0,
+                                                               "end":  4,
+                                                               "count":  5,
+                                                               "innerDiff":  4.981
+                                                           },
+                                                           {
+                                                               "start":  5,
+                                                               "end":  41,
+                                                               "count":  37,
+                                                               "innerDiff":  21.192
+                                                           }
+                                                       ]
+                                      },
+                    "arcade_a_01":  {
+                                        "frames":  65,
+                                        "meanDiff":  17.815,
+                                        "stdDiff":  15.594,
+                                        "cutThreshold":  36.528,
+                                        "segments":  [
+                                                         {
+                                                             "start":  0,
+                                                             "end":  42,
+                                                             "count":  43,
+                                                             "innerDiff":  24.345
+                                                         },
+                                                         {
+                                                             "start":  43,
+                                                             "end":  51,
+                                                             "count":  9,
+                                                             "innerDiff":  2.444
+                                                         },
+                                                         {
+                                                             "start":  52,
+                                                             "end":  60,
+                                                             "count":  9,
+                                                             "innerDiff":  1.481
+                                                         },
+                                                         {
+                                                             "start":  61,
+                                                             "end":  64,
+                                                             "count":  4,
+                                                             "innerDiff":  2.702
+                                                         }
+                                                     ]
+                                    }
+                }
+}

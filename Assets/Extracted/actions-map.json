@@ -1,0 +1,535 @@
+{
+    "generated":  "2026-12-20 14:16",
+    "source":  "visual segmentation refined by engine hit pulses (res_wc f15/f17)",
+    "note":  "Long multi-swing segments are split at engine pulse clusters; hits lists the engine impact frames of each segment.",
+    "atlases":  [
+                    {
+                        "atlas":  "kale_2hsword",
+                        "segments":  [
+                                         {
+                                             "label":  "atk1",
+                                             "from":  0,
+                                             "count":  29,
+                                             "hits":  [
+                                                          26
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk2",
+                                             "from":  29,
+                                             "count":  22,
+                                             "hits":  [
+                                                          50
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "hit",
+                                             "from":  51,
+                                             "count":  4,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  55,
+                                             "count":  28,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  83,
+                                             "count":  18,
+                                             "hits":  [
+                                                          94
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  101,
+                                             "count":  66,
+                                             "hits":  [
+                                                          130
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  167,
+                                             "count":  16,
+                                             "hits":  [
+                                                          181
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "hit",
+                                             "from":  183,
+                                             "count":  6,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "hit",
+                                             "from":  189,
+                                             "count":  6,
+                                             "hits":  [
+                                                          191
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "hit",
+                                             "from":  195,
+                                             "count":  5,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  200,
+                                             "count":  11,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  211,
+                                             "count":  8,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  219,
+                                             "count":  17,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  236,
+                                             "count":  11,
+                                             "hits":  [
+                                                          246
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  247,
+                                             "count":  44,
+                                             "hits":  [
+                                                          248,
+                                                          249,
+                                                          254,
+                                                          256,
+                                                          258,
+                                                          261,
+                                                          262,
+                                                          264
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  291,
+                                             "count":  90,
+                                             "hits":  [
+                                                          318,
+                                                          324,
+                                                          331,
+                                                          334,
+                                                          348,
+                                                          352,
+                                                          355,
+                                                          360
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  381,
+                                             "count":  23,
+                                             "hits":  [
+                                                          403
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  404,
+                                             "count":  26,
+                                             "hits":  [
+                                                          411,
+                                                          422
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "hit",
+                                             "from":  430,
+                                             "count":  5,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  435,
+                                             "count":  13,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  448,
+                                             "count":  10,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  458,
+                                             "count":  44,
+                                             "hits":  [
+                                                          466
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  502,
+                                             "count":  28,
+                                             "hits":  [
+                                                          514
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "hit",
+                                             "from":  530,
+                                             "count":  4,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  534,
+                                             "count":  16,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  550,
+                                             "count":  7,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  557,
+                                             "count":  72,
+                                             "hits":  [
+                                                          563,
+                                                          583,
+                                                          590
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  629,
+                                             "count":  62,
+                                             "hits":  [
+                                                          669,
+                                                          674
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  691,
+                                             "count":  35,
+                                             "hits":  [
+                                                          709
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  726,
+                                             "count":  38,
+                                             "hits":  [
+                                                          743
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  764,
+                                             "count":  33,
+                                             "hits":  [
+                                                          786
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "hit",
+                                             "from":  797,
+                                             "count":  4,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  801,
+                                             "count":  30,
+                                             "hits":  [
+                                                          808
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  831,
+                                             "count":  7,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "hit",
+                                             "from":  838,
+                                             "count":  6,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "hit",
+                                             "from":  844,
+                                             "count":  5,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "hit",
+                                             "from":  849,
+                                             "count":  5,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  854,
+                                             "count":  12,
+                                             "hits":  [
+                                                          862
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  866,
+                                             "count":  31,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  897,
+                                             "count":  33,
+                                             "hits":  [
+                                                          903
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "die",
+                                             "from":  930,
+                                             "count":  47,
+                                             "hits":  [
+
+                                                      ]
+                                         }
+                                     ]
+                    },
+                    {
+                        "atlas":  "zombie_male",
+                        "segments":  [
+                                         {
+                                             "label":  "atk1",
+                                             "from":  0,
+                                             "count":  22,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk2",
+                                             "from":  22,
+                                             "count":  8,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "die",
+                                             "from":  30,
+                                             "count":  15,
+                                             "hits":  [
+
+                                                      ]
+                                         }
+                                     ]
+                    },
+                    {
+                        "atlas":  "zombie_female",
+                        "segments":  [
+                                         {
+                                             "label":  "atk1",
+                                             "from":  0,
+                                             "count":  10,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk2",
+                                             "from":  10,
+                                             "count":  24,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  34,
+                                             "count":  16,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "die",
+                                             "from":  50,
+                                             "count":  10,
+                                             "hits":  [
+
+                                                      ]
+                                         }
+                                     ]
+                    },
+                    {
+                        "atlas":  "zombie_hunter",
+                        "segments":  [
+                                         {
+                                             "label":  "atk1",
+                                             "from":  0,
+                                             "count":  32,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "die",
+                                             "from":  32,
+                                             "count":  10,
+                                             "hits":  [
+
+                                                      ]
+                                         }
+                                     ]
+                    },
+                    {
+                        "atlas":  "mon_mutant",
+                        "segments":  [
+                                         {
+                                             "label":  "atk1",
+                                             "from":  0,
+                                             "count":  28,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk2",
+                                             "from":  28,
+                                             "count":  18,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  46,
+                                             "count":  10,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk3",
+                                             "from":  56,
+                                             "count":  21,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "die",
+                                             "from":  77,
+                                             "count":  9,
+                                             "hits":  [
+
+                                                      ]
+                                         }
+                                     ]
+                    },
+                    {
+                        "atlas":  "arcade_a_01",
+                        "segments":  [
+                                         {
+                                             "label":  "atk1",
+                                             "from":  0,
+                                             "count":  13,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "atk2",
+                                             "from":  13,
+                                             "count":  12,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "hit",
+                                             "from":  25,
+                                             "count":  6,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "hit",
+                                             "from":  31,
+                                             "count":  4,
+                                             "hits":  [
+
+                                                      ]
+                                         },
+                                         {
+                                             "label":  "die",
+                                             "from":  35,
+                                             "count":  30,
+                                             "hits":  [
+
+                                                      ]
+                                         }
+                                     ]
+                    }
+                ]
+}

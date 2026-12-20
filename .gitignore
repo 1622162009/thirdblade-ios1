@@ -1,0 +1,16 @@
+# Xcode
+ios/build/
+ios/*.xcodeproj
+ios/*.xcworkspace
+ios/DerivedData/
+*.ipa
+*.dSYM
+
+# 中间产物
+tools/*.log
+tools/elf-functions.json.tmp
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+desktop.ini
