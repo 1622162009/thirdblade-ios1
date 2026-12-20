@@ -35,7 +35,7 @@ final class GameScene: SKScene {
         var hp: CGFloat = 1
         var maxHp: CGFloat = 1
         var face: CGFloat = 1
-        var speed: CGFloat = 0
+        var moveSpeed: CGFloat = 0
         var vy: CGFloat = 0
         var height: CGFloat = 0
         var groundY: CGFloat = 0
@@ -169,7 +169,8 @@ final class GameScene: SKScene {
         p.size = p.texture?.size() ?? CGSize(width: 64, height: 64)
         p.seg = self.segments(playerFrames, atlas: C.playerAtlas)
         p.atlasName = C.playerAtlas
-        p.hp = p.maxHp = 100
+        p.hp = 100
+        p.maxHp = 100
         p.groundY = groundY
         p.position = CGPoint(x: 220, y: groundY)
         p.zPosition = 5
@@ -409,7 +410,7 @@ final class GameScene: SKScene {
             let dir: CGFloat = p.position.x >= e.position.x ? 1 : -1
             e.setFace(dir)
             if !(e.stateName == "hit" && e.stateTime < 0.22) {
-                e.position.x += dir * e.speed * dt
+                e.position.x += dir * e.moveSpeed * dt
                 e.play("run", loop: true, frameRate: 0.09)
             }
             if abs(e.position.x - p.position.x) < 60 && abs(e.position.y - p.position.y) < 90 && p.cooldown <= 0 {
@@ -508,8 +509,9 @@ final class GameScene: SKScene {
         e.size = first?.size() ?? CGSize(width: 64, height: 64)
         e.seg = seg
         e.atlasName = kind.atlas
-        e.hp = e.maxHp = kind.hp
-        e.speed = kind.speed
+        e.hp = kind.hp
+        e.maxHp = kind.hp
+        e.moveSpeed = kind.speed
         e.groundY = groundY
         let dir: CGFloat = Bool.random() ? 1 : -1
         e.position = CGPoint(x: player!.position.x + dir * (size.width * 0.55 + CGFloat.random(in: 0...200)),

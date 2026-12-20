@@ -177,7 +177,7 @@ final class AssetCatalog {
         let atlases: [Atlas]
     }
 
-    private(set) var actionEvents: [String: ActionEventsFile.Atlas] = [:]
+    private var actionEvents: [String: ActionEventsFile.Atlas] = [:]
 
     func loadActionEvents() {
         guard actionEvents.isEmpty else { return }
