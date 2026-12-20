@@ -185,7 +185,8 @@ final class GameScene: SKScene {
         pool = enemies.map { ($0.0, self.segments($0.1, atlas: $0.0.atlas)) }
 
         statusLabel.isHidden = true
-        cam.position = CGPoint(x: p.position.x, y: 0)
+        // 场景坐标原点在左下角，内容铺在 0...size.height；相机必须抬到屏幕中心，否则只露出顶部一条
+        cam.position = CGPoint(x: p.position.x, y: size.height / 2)
         ready = true
         running = true
         lastTime = 0
@@ -529,7 +530,7 @@ final class GameScene: SKScene {
         let halfW = size.width / 2
         let target = max(halfW, min(C.worldWidth - halfW, p.position.x))
         cam.position.x += (target - cam.position.x) * 0.18
-        cam.position.y = 0
+        cam.position.y = size.height / 2
     }
 
     private func updateBackground() {
