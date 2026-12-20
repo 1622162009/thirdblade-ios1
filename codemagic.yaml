@@ -7,26 +7,17 @@ workflows:
       xcode: latest
       vars:
         XCODE_SCHEME: ThirdBlade
-        # 第 2 步拿到的 Release 附件直链，粘到这里
-        SRC_ZIP_URL: "https://github.com/USER/REPO/releases/download/v1/thirdblade_ios_for_codemagic.zip"
     scripts:
-      - name: Fetch sources from release asset
-        script: |
-          set -e
-          curl -L --retry 3 --fail -o /tmp/src.zip "$SRC_ZIP_URL"
-          ls -lh /tmp/src.zip
-          rm -rf src && mkdir -p src
-          unzip -q /tmp/src.zip -d src
-          echo "--- unpacked ---"
-          ls -la src
       - name: Toolchain
         script: |
+          set -e
           xcodebuild -version
           command -v xcodegen >/dev/null 2>&1 || brew install xcodegen
+          xcodegen --version
       - name: Locate project root
         script: |
           set -e
-          P="$(find src -maxdepth 4 -name project.yml -path '*/ios/*' | head -1)"
+          P="$(find . -maxdepth 4 -name project.yml -path '*/ios/project.yml' | head -1)"
           [ -n "$P" ] || { echo "project.yml not found"; exit 1; }
           ROOT="$(cd "$(dirname "$P")/.." && pwd)"
           echo "ROOT=$ROOT"
@@ -66,4 +57,4 @@ workflows:
           ls -lh ThirdBlade.ipa
           /usr/libexec/PlistBuddy -c "Print :CFBundleIdentifier" Payload/ThirdBlade.app/Info.plist
     artifacts:
-      - "src/**/ThirdBlade.ipa"
+      - ios/build/ipa/ThirdBlade.ipa
